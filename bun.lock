@@ -17,7 +17,7 @@
         "recharts": "2.15.4",
         "semantic-release": "26.0.2",
         "typescript": "7.0.2",
-        "victory": "38.2.0",
+        "victory": "38.2.1",
       },
       "peerDependencies": {
         "@react-pdf/renderer": "^4.3.1",
@@ -777,63 +777,63 @@
 
     "verkit": ["verkit@0.5.0", "", {}, "sha512-u4J1hr6Y+C/hit34GwL3eIcUf3wngT8TlYUjK7tk0jxydKLAq3sYvifjdTDA6U3KCKRcQCQDGf/srjxfZF3l7g=="],
 
-    "victory": ["victory@38.2.0", "", { "dependencies": { "victory-area": "38.2.0", "victory-axis": "38.2.0", "victory-bar": "38.2.0", "victory-box-plot": "38.2.0", "victory-brush-container": "38.2.0", "victory-brush-line": "38.2.0", "victory-candlestick": "38.2.0", "victory-canvas": "38.2.0", "victory-chart": "38.2.0", "victory-core": "38.2.0", "victory-create-container": "38.2.0", "victory-cursor-container": "38.2.0", "victory-errorbar": "38.2.0", "victory-group": "38.2.0", "victory-histogram": "38.2.0", "victory-legend": "38.2.0", "victory-line": "38.2.0", "victory-pie": "38.2.0", "victory-polar-axis": "38.2.0", "victory-scatter": "38.2.0", "victory-selection-container": "38.2.0", "victory-shared-events": "38.2.0", "victory-stack": "38.2.0", "victory-tooltip": "38.2.0", "victory-voronoi": "38.2.0", "victory-voronoi-container": "38.2.0", "victory-zoom-container": "38.2.0" }, "peerDependencies": { "react": ">=18" } }, "sha512-gZAHbnfSwC1K0RgDJzcHQDY+dAKKRoy0vZ5VCjcqTx0i9yJD0TiV48NHa8jx39tN9EgcJVI0UMNQIBiNJ+QfnA=="],
+    "victory": ["victory@38.2.1", "", { "dependencies": { "victory-area": "38.2.1", "victory-axis": "38.2.1", "victory-bar": "38.2.1", "victory-box-plot": "38.2.1", "victory-brush-container": "38.2.1", "victory-brush-line": "38.2.1", "victory-candlestick": "38.2.1", "victory-canvas": "38.2.1", "victory-chart": "38.2.1", "victory-core": "38.2.1", "victory-create-container": "38.2.1", "victory-cursor-container": "38.2.1", "victory-errorbar": "38.2.1", "victory-group": "38.2.1", "victory-histogram": "38.2.1", "victory-legend": "38.2.1", "victory-line": "38.2.1", "victory-pie": "38.2.1", "victory-polar-axis": "38.2.1", "victory-scatter": "38.2.1", "victory-selection-container": "38.2.1", "victory-shared-events": "38.2.1", "victory-stack": "38.2.1", "victory-tooltip": "38.2.1", "victory-voronoi": "38.2.1", "victory-voronoi-container": "38.2.1", "victory-zoom-container": "38.2.1" }, "peerDependencies": { "react": ">=18" } }, "sha512-MjgTWUjmpCwJsluTOu1nadKQ2AY0qk03xTbbarseV7wafnfpGjX1dlTn6O5AVydebTIuKiHcasIfrKjf0dkNyg=="],
 
-    "victory-area": ["victory-area@38.2.0", "", { "dependencies": { "lodash": "^4.18.1", "victory-core": "38.2.0", "victory-vendor": "38.2.0" }, "peerDependencies": { "react": ">=18" } }, "sha512-Uk9JaDMM87Fo7/SDy+fcG79+9HzhCsBnf9kgUxzIUmkpUEMZNita0wMQyM6mPemC8nvq8CHumE6Xh7zk6p0gNg=="],
+    "victory-area": ["victory-area@38.2.1", "", { "dependencies": { "lodash": "^4.18.1", "victory-core": "38.2.1", "victory-vendor": "38.2.1" }, "peerDependencies": { "react": ">=18" } }, "sha512-QYw7xN6fiQG3Id05KfNuMIOmVTXNA7t3gk+VHaK1G31aXtXh6NA+GcsPl0dv822bjFXanjj3Q1Rb6Eav5/iXjQ=="],
 
-    "victory-axis": ["victory-axis@38.2.0", "", { "dependencies": { "lodash": "^4.18.1", "victory-core": "38.2.0" }, "peerDependencies": { "react": ">=18" } }, "sha512-OptRqnx3ELTa3pniZGU7BAmKBop+skR7UlQy2qpJnqKamyAbzr+uTfKIyzxxsxXPmMCDZFK2Y7TJyKl1D6CkuA=="],
+    "victory-axis": ["victory-axis@38.2.1", "", { "dependencies": { "lodash": "^4.18.1", "victory-core": "38.2.1" }, "peerDependencies": { "react": ">=18" } }, "sha512-X+WnwoOdI7X+mxMzwSxu9wYqxwEuOVmzbQaJR4Ke/WHiWF6VEazShHP23TEuEWupAtMMLfqUT7g1HOo1y+BGhQ=="],
 
-    "victory-bar": ["victory-bar@38.2.0", "", { "dependencies": { "lodash": "^4.18.1", "victory-core": "38.2.0", "victory-vendor": "38.2.0" }, "peerDependencies": { "react": ">=18" } }, "sha512-hReTCoLpzUxAm5TDJ/oyFZUoBq240xHUYpLY2QUQVTHiM3lsAwbGH0BQA2qxvuZwJM3fVYLUJc/I+D/hmtD6Ng=="],
+    "victory-bar": ["victory-bar@38.2.1", "", { "dependencies": { "lodash": "^4.18.1", "victory-core": "38.2.1", "victory-vendor": "38.2.1" }, "peerDependencies": { "react": ">=18" } }, "sha512-KXfp6qH3u1fzmN+oz/sBQtqtE30ZpAHlSgFoMc6EgcH/UmS9aTUZkoQVJ9Os8wlQIytj11ZTJQ+AtMDh8Cc19g=="],
 
-    "victory-box-plot": ["victory-box-plot@38.2.0", "", { "dependencies": { "lodash": "^4.18.1", "victory-core": "38.2.0", "victory-vendor": "38.2.0" }, "peerDependencies": { "react": ">=18" } }, "sha512-3Tzvpqvt2kM6MqjuWgUIpkWnt3Y71KoDmOhR1vHzHJk0t7MfzHSddQS5wo3xsnd6W4FZorXJMCMTl6wQK/Kjpw=="],
+    "victory-box-plot": ["victory-box-plot@38.2.1", "", { "dependencies": { "lodash": "^4.18.1", "victory-core": "38.2.1", "victory-vendor": "38.2.1" }, "peerDependencies": { "react": ">=18" } }, "sha512-jc+qrhbiSyLfRLONvh7zgQJEPSEiw7H4E5bKzN5fbr4odiHOXv3BblP7c7ataF25AhcBetMkOoZh5ONq1jxjPQ=="],
 
-    "victory-brush-container": ["victory-brush-container@38.2.0", "", { "dependencies": { "lodash": "^4.18.1", "react-fast-compare": "^3.2.0", "victory-core": "38.2.0" }, "peerDependencies": { "react": ">=18" } }, "sha512-fKonq0MGrQxE2v/9Uwhr8sCtbHNiAkFP9x/rNifW7IKV4oDuRRBdP6AyBgLAPH37fn+X6/mx+fXiFZCImkv6pA=="],
+    "victory-brush-container": ["victory-brush-container@38.2.1", "", { "dependencies": { "lodash": "^4.18.1", "react-fast-compare": "^3.2.0", "victory-core": "38.2.1" }, "peerDependencies": { "react": ">=18" } }, "sha512-ZlEjhXcf8pHm9mBl7TeQSVycKI/emu0e4ft9I0AG+FUZ8cmJkHz0+Qy9e+lr0yFK8Seom72W75+bDrZv/oLiuA=="],
 
-    "victory-brush-line": ["victory-brush-line@38.2.0", "", { "dependencies": { "lodash": "^4.18.1", "react-fast-compare": "^3.2.0", "victory-core": "38.2.0" }, "peerDependencies": { "react": ">=18" } }, "sha512-L9z7PLn8oIo5FDLhC7Zh9fmJ4O3bRzi8GHbVROiHdOjvjflU/q0IxJcXhv3pMlDTVsiOqeVpVDQ04MfA5HDXCA=="],
+    "victory-brush-line": ["victory-brush-line@38.2.1", "", { "dependencies": { "lodash": "^4.18.1", "react-fast-compare": "^3.2.0", "victory-core": "38.2.1" }, "peerDependencies": { "react": ">=18" } }, "sha512-GMtxLIhWuisb5DXo1wh8AiDbr9vZxKJp3wuucK0u3RhmAISGQkICDH/6PZi7NBdUhmveMHQHfzdlpH6lEFn5zA=="],
 
-    "victory-candlestick": ["victory-candlestick@38.2.0", "", { "dependencies": { "lodash": "^4.18.1", "victory-core": "38.2.0" }, "peerDependencies": { "react": ">=18" } }, "sha512-f9SMiWQO6iuG45boql9xjN/ktmiCZlre5JfafYW+FjSKas0AYIrOYRXkYwxg/DxkxyYN7kLXXEbO38H0xNGU3A=="],
+    "victory-candlestick": ["victory-candlestick@38.2.1", "", { "dependencies": { "lodash": "^4.18.1", "victory-core": "38.2.1" }, "peerDependencies": { "react": ">=18" } }, "sha512-BNdbPQ52MgI0w/4Pzjki4GZ0JLjNfqOE6+uSuzhBznV1s51E8Rpr4Ught1fa3a8Tfz9JaM1S5/KZFhQZAADOMg=="],
 
-    "victory-canvas": ["victory-canvas@38.2.0", "", { "dependencies": { "victory-bar": "38.2.0", "victory-core": "38.2.0" }, "peerDependencies": { "react": ">=18" } }, "sha512-LkGVJcS7M5KcGjGQP2aprTPuxQi0Fuk2WUs1x9OApj2LQniwycJSdPj6OxAzGmuyrNLLORnEpY0o7rXO9/hGJQ=="],
+    "victory-canvas": ["victory-canvas@38.2.1", "", { "dependencies": { "victory-bar": "38.2.1", "victory-core": "38.2.1" }, "peerDependencies": { "react": ">=18" } }, "sha512-RFmCeJ26UtlOiEZUTfNYOc9w0v9anAukZtsrLfXLXeRQezxytdlyg9Red82Vs+Ehuad3ESeMEfLHtdAfmpCnbw=="],
 
-    "victory-chart": ["victory-chart@38.2.0", "", { "dependencies": { "lodash": "^4.18.1", "react-fast-compare": "^3.2.0", "victory-axis": "38.2.0", "victory-core": "38.2.0", "victory-polar-axis": "38.2.0", "victory-shared-events": "38.2.0" }, "peerDependencies": { "react": ">=18" } }, "sha512-x0ZjJNvvLR2zD3w//ERSh2NOYHUXlQXSP8RWMlMCOUI0qWXNkztBWrH+OLg+v4QgMczxBaApPasRm/ZMI9juHw=="],
+    "victory-chart": ["victory-chart@38.2.1", "", { "dependencies": { "lodash": "^4.18.1", "react-fast-compare": "^3.2.0", "victory-axis": "38.2.1", "victory-core": "38.2.1", "victory-polar-axis": "38.2.1", "victory-shared-events": "38.2.1" }, "peerDependencies": { "react": ">=18" } }, "sha512-s25NfOL16Iq7nby2sFnXLndSw/SVul98j3ueKu7TTgIHMFJDu8EX8gA0zR3WGn3IY6ffnqjpfqEvOMXnMis2ig=="],
 
-    "victory-core": ["victory-core@38.2.0", "", { "dependencies": { "lodash": "^4.18.1", "react-fast-compare": "^3.2.0", "victory-vendor": "38.2.0" }, "peerDependencies": { "react": ">=18" } }, "sha512-S3c/5b7VKxlIlnyy2WihzB2dld8b7WGudAsI9kWLp7QPXrJU7ZsMEVS/bV7rR7u30z7Cn0p/0IPK5n4+tPMQ2A=="],
+    "victory-core": ["victory-core@38.2.1", "", { "dependencies": { "lodash": "^4.18.1", "react-fast-compare": "^3.2.0", "victory-vendor": "38.2.1" }, "peerDependencies": { "react": ">=18" } }, "sha512-ZirQOqIh694W0RjsS15Nm9JKGu29AeO98xAMtUB0zSF/WKZYOEBEJu4OoBF0OM+znIYHulx7Afe3p5SuzXeflQ=="],
 
-    "victory-create-container": ["victory-create-container@38.2.0", "", { "dependencies": { "lodash": "^4.18.1", "victory-brush-container": "38.2.0", "victory-core": "38.2.0", "victory-cursor-container": "38.2.0", "victory-selection-container": "38.2.0", "victory-voronoi-container": "38.2.0", "victory-zoom-container": "38.2.0" }, "peerDependencies": { "react": ">=18" } }, "sha512-tbXYhssBkk5uUhz9zHEwgBPVfwuyxJmSMk8VSxEu54qLEZbAD8lEAto6bkQ7oX4zLLp2ezx99ezDToWpUY8GXQ=="],
+    "victory-create-container": ["victory-create-container@38.2.1", "", { "dependencies": { "lodash": "^4.18.1", "victory-brush-container": "38.2.1", "victory-core": "38.2.1", "victory-cursor-container": "38.2.1", "victory-selection-container": "38.2.1", "victory-voronoi-container": "38.2.1", "victory-zoom-container": "38.2.1" }, "peerDependencies": { "react": ">=18" } }, "sha512-NyDtTkzK1C3JPG9cfYULvw9WNBj7IbdGQ0y5N5y/Wq2/7LZKBwPCh6MF2/dgSlu5YAOxwFZ3P7obve9AeboSuQ=="],
 
-    "victory-cursor-container": ["victory-cursor-container@38.2.0", "", { "dependencies": { "lodash": "^4.18.1", "victory-core": "38.2.0" }, "peerDependencies": { "react": ">=18" } }, "sha512-JfsL6wWiA1BJAhpXPerSk0ZyR5WU74wg3C1uOeavYyfRS0qdZ6nOOhcv7VLp+oA974JRmd/YmOT849+NyPcHXA=="],
+    "victory-cursor-container": ["victory-cursor-container@38.2.1", "", { "dependencies": { "lodash": "^4.18.1", "victory-core": "38.2.1" }, "peerDependencies": { "react": ">=18" } }, "sha512-H8rpqRksbWig1zz35Eslmt13cXxCIJbusmoRlz7TZUGTcCnTI4uJ0PCTKARs47VNooJhypHCRpDtgPmiXVCFiw=="],
 
-    "victory-errorbar": ["victory-errorbar@38.2.0", "", { "dependencies": { "lodash": "^4.18.1", "victory-core": "38.2.0" }, "peerDependencies": { "react": ">=18" } }, "sha512-PuwzAVX06AWMW1Bpkeoc7AZUOlnhjT9ySH6ASHMgqoKcyElQZKZaGO9Bg8jkQixowynBsvcJ3+kuD4ju19PJkQ=="],
+    "victory-errorbar": ["victory-errorbar@38.2.1", "", { "dependencies": { "lodash": "^4.18.1", "victory-core": "38.2.1" }, "peerDependencies": { "react": ">=18" } }, "sha512-gqVunTlSzyB3cYviH8JdYZVXVXIR4IxgsilEuwVziCachREhRByaMXpAqfE8gV7qcUOob1JkQoVPOyMsrISE3g=="],
 
-    "victory-group": ["victory-group@38.2.0", "", { "dependencies": { "lodash": "^4.18.1", "react-fast-compare": "^3.2.0", "victory-core": "38.2.0", "victory-shared-events": "38.2.0" }, "peerDependencies": { "react": ">=18" } }, "sha512-vVTgh22GiyZQJXSGsiFR6GJl/He7kYYBtbsaawKq6GdCrMxNUnVF/yZop4lRT51SlA7rx0U7bFX3HY2w7HUGXg=="],
+    "victory-group": ["victory-group@38.2.1", "", { "dependencies": { "lodash": "^4.18.1", "react-fast-compare": "^3.2.0", "victory-core": "38.2.1", "victory-shared-events": "38.2.1" }, "peerDependencies": { "react": ">=18" } }, "sha512-DsjIdg/w9nvJCghiXmoG0liHy9vLlTJJQCk5QQJJXJ2hjZNaDFB/wZPxclsu3XVoeiwC5ATr8acSF73toPFmMw=="],
 
-    "victory-histogram": ["victory-histogram@38.2.0", "", { "dependencies": { "react-fast-compare": "^3.2.0", "victory-bar": "38.2.0", "victory-core": "38.2.0", "victory-vendor": "38.2.0" }, "peerDependencies": { "react": ">=18" } }, "sha512-8zRWc+oN7GRB6sbyP8pP9CE0aDdKTyOhGZzrXgaZlG2kAifR9ymrgfbBFtOjDqxoW528/V/oCppbzKqRGIfYPQ=="],
+    "victory-histogram": ["victory-histogram@38.2.1", "", { "dependencies": { "react-fast-compare": "^3.2.0", "victory-bar": "38.2.1", "victory-core": "38.2.1", "victory-vendor": "38.2.1" }, "peerDependencies": { "react": ">=18" } }, "sha512-QJkW7wqqL7gD5Sox9d27hE3h8OcbLtWSH2Sa/jrN+56x2Ff8k2g988f4W+MtvgGcl6iMkqk7abr0ERfL3XjJlg=="],
 
-    "victory-legend": ["victory-legend@38.2.0", "", { "dependencies": { "lodash": "^4.18.1", "victory-core": "38.2.0" }, "peerDependencies": { "react": ">=18" } }, "sha512-IYloYWCTI1/1oqJ9Ofmf7sjIfSeM2W1XKjE5AnptYSnRQmE+pE3hzJR76CmMLiuNz7r0QPh8Lwm8kN9L6JQEmw=="],
+    "victory-legend": ["victory-legend@38.2.1", "", { "dependencies": { "lodash": "^4.18.1", "victory-core": "38.2.1" }, "peerDependencies": { "react": ">=18" } }, "sha512-yjQvDPXC9+Fxc1EAIxES0ZCKGQ4oJet+bIYCJmdIJlPCuy9JtR6T0lw5jXhmAiixs/xqaAqJbV9j9dJ/2j0sxQ=="],
 
-    "victory-line": ["victory-line@38.2.0", "", { "dependencies": { "lodash": "^4.18.1", "victory-core": "38.2.0", "victory-vendor": "38.2.0" }, "peerDependencies": { "react": ">=18" } }, "sha512-eht0jNe5q0lZGbOh6M5nmFO/CF8n5loLMJzyPjkcSofZYykNdg32La37Xw5AMhCZL63i2jjsK5XVCJVTtLUHYA=="],
+    "victory-line": ["victory-line@38.2.1", "", { "dependencies": { "lodash": "^4.18.1", "victory-core": "38.2.1", "victory-vendor": "38.2.1" }, "peerDependencies": { "react": ">=18" } }, "sha512-hDCxzZ0B53Ualjrzh8/oBvdwamBJk6q/Bkp7ZXCoiAZLG8+YzUOu9N5xIn7Rf7IHadINiwel2OgDvtra6jOKAg=="],
 
-    "victory-pie": ["victory-pie@38.2.0", "", { "dependencies": { "lodash": "^4.18.1", "victory-core": "38.2.0", "victory-vendor": "38.2.0" }, "peerDependencies": { "react": ">=18" } }, "sha512-PUzC9gh+DmAEyMRZuLFrCGNXy0B1ygsf26zGj/wHflVUxLh2bMFurvvjbjKZfbNiD6bqlyWVGO9Fw4JvuB14oQ=="],
+    "victory-pie": ["victory-pie@38.2.1", "", { "dependencies": { "lodash": "^4.18.1", "victory-core": "38.2.1", "victory-vendor": "38.2.1" }, "peerDependencies": { "react": ">=18" } }, "sha512-OU/iBjwITLUABLng0nmM+WSYy5cPWdrGgQLQdItSWGlKPsVbQhO9IxNtwQAwgJn/5p3XI5pXw90y7sK/mBd2Iw=="],
 
-    "victory-polar-axis": ["victory-polar-axis@38.2.0", "", { "dependencies": { "lodash": "^4.18.1", "victory-core": "38.2.0" }, "peerDependencies": { "react": ">=18" } }, "sha512-Bg03mnIkJMpvWEezsk0igctKBpt8/swOjdpcWHIjJZNGtSIarL9zBu6tcW+/4Ps/5qrJ/v67SofXVdPBmiWMAQ=="],
+    "victory-polar-axis": ["victory-polar-axis@38.2.1", "", { "dependencies": { "lodash": "^4.18.1", "victory-core": "38.2.1" }, "peerDependencies": { "react": ">=18" } }, "sha512-dfmrDkn+4Cm6d1unZjw3PbE/Gqmyx6bfOa1frs7U7VydF5svlaQoruEUrhpH1wnsk20GnI0s/Mmg3EPmDeKHWg=="],
 
-    "victory-scatter": ["victory-scatter@38.2.0", "", { "dependencies": { "victory-core": "38.2.0" }, "peerDependencies": { "react": ">=18" } }, "sha512-Uk/qkXYUJUg6/+rxi74At+1VxskoeLrdY21rV9epMKApFQ0nmmnQo9hTRmqgw0Ih9YE4x2kV+mdrhx/1NHtUbA=="],
+    "victory-scatter": ["victory-scatter@38.2.1", "", { "dependencies": { "victory-core": "38.2.1" }, "peerDependencies": { "react": ">=18" } }, "sha512-qOYGHQg43tFPXl1O4M1Qack2MK7iLADvsGd7UX74uVcoJVhAeV3twxAeZBamKzHmKKR9O8wyeIb1eS3pTjp7fg=="],
 
-    "victory-selection-container": ["victory-selection-container@38.2.0", "", { "dependencies": { "lodash": "^4.18.1", "victory-core": "38.2.0" }, "peerDependencies": { "react": ">=18" } }, "sha512-kuZjgjbG7PMGKAelyo5u70kKuKRBIL9BCDIR4FI9+mGlPEbQYyTDKonouMXC23jjYlsSgO1NgNJ6KoR7gAZjOQ=="],
+    "victory-selection-container": ["victory-selection-container@38.2.1", "", { "dependencies": { "lodash": "^4.18.1", "victory-core": "38.2.1" }, "peerDependencies": { "react": ">=18" } }, "sha512-+hYDH54WVUeweDW9jr9RT4Syq9q6E6dfXbjPHp6sRakG79Vqa2GX3IyUYPUDNFRmXyaOgDBGKiWg2J1MfF5+lw=="],
 
-    "victory-shared-events": ["victory-shared-events@38.2.0", "", { "dependencies": { "json-stringify-safe": "^5.0.1", "lodash": "^4.18.1", "react-fast-compare": "^3.2.0", "victory-core": "38.2.0" }, "peerDependencies": { "react": ">=18" } }, "sha512-wFZbD4Ha3CS5pR9A9RAIOdcUrhiOgCZ3TvUjQMrn2PJwOlbE0kjJJ3FhGmWfsV5KGOaPTIOfVJn1OKy/QaYD1Q=="],
+    "victory-shared-events": ["victory-shared-events@38.2.1", "", { "dependencies": { "json-stringify-safe": "^5.0.1", "lodash": "^4.18.1", "react-fast-compare": "^3.2.0", "victory-core": "38.2.1" }, "peerDependencies": { "react": ">=18" } }, "sha512-qRQVRphi2NjDybJx+DFciyyo0jFhw6lFWSthXDvVNPqruKpMZciWJdwsNzuw8Ygh7Ura14ak6sS3rdFcQ2bjGQ=="],
 
-    "victory-stack": ["victory-stack@38.2.0", "", { "dependencies": { "lodash": "^4.18.1", "react-fast-compare": "^3.2.0", "victory-core": "38.2.0", "victory-shared-events": "38.2.0" }, "peerDependencies": { "react": ">=18" } }, "sha512-gTei1/qJdwhqqUsyXrzipntP9Lrorl1zawUrpYsDiKyhDQ/LfE+W9VH2hJvZgZVojz+y08hyerARGHvPBgSXMA=="],
+    "victory-stack": ["victory-stack@38.2.1", "", { "dependencies": { "lodash": "^4.18.1", "react-fast-compare": "^3.2.0", "victory-core": "38.2.1", "victory-shared-events": "38.2.1" }, "peerDependencies": { "react": ">=18" } }, "sha512-mgimeUnq04zHUmDlyE+YkYTJhRZP5xnFH6XDqD2baHvfCX3nIE1UMyTcwvQez6Wp/bwJ5DzXIZ3hEJuXq/2hiw=="],
 
-    "victory-tooltip": ["victory-tooltip@38.2.0", "", { "dependencies": { "lodash": "^4.18.1", "victory-core": "38.2.0" }, "peerDependencies": { "react": ">=18" } }, "sha512-qwuL5QgLaTKHg7aUsmEOh+eLOv4o/NxKV0ehR6vaaUmxb5NAsG+L9UBsHgbgCMHr/FQZTxNWIsMUX33otj744Q=="],
+    "victory-tooltip": ["victory-tooltip@38.2.1", "", { "dependencies": { "lodash": "^4.18.1", "victory-core": "38.2.1" }, "peerDependencies": { "react": ">=18" } }, "sha512-KopDWTGyPj+K/yytDN3XRdXt+m+E/31swNXXMYlyWssm3Bvi9ZPLD1TkqYUndm8x6zB8+zReAHIME2o4jHW/YQ=="],
 
     "victory-vendor": ["victory-vendor@36.9.2", "", { "dependencies": { "@types/d3-array": "^3.0.3", "@types/d3-ease": "^3.0.0", "@types/d3-interpolate": "^3.0.1", "@types/d3-scale": "^4.0.2", "@types/d3-shape": "^3.1.0", "@types/d3-time": "^3.0.0", "@types/d3-timer": "^3.0.0", "d3-array": "^3.1.6", "d3-ease": "^3.0.1", "d3-interpolate": "^3.0.1", "d3-scale": "^4.0.2", "d3-shape": "^3.1.0", "d3-time": "^3.0.0", "d3-timer": "^3.0.1" } }, "sha512-PnpQQMuxlwYdocC8fIJqVXvkeViHYzotI+NJrCuav0ZYFoq912ZHBk3mCeuj+5/VpodOjPe1z0Fk2ihgzlXqjQ=="],
 
-    "victory-voronoi": ["victory-voronoi@38.2.0", "", { "dependencies": { "d3-voronoi": "^1.1.4", "lodash": "^4.18.1", "victory-core": "38.2.0" }, "peerDependencies": { "react": ">=18" } }, "sha512-LZaAqKxD6bT9Uay/rPnDfRvRq0i9/lk9+Nz2GchRD3wolTWoZqbmi7cB+DH4du3GRL1GebrBXYZ8IxieWmmS4g=="],
+    "victory-voronoi": ["victory-voronoi@38.2.1", "", { "dependencies": { "d3-voronoi": "^1.1.4", "lodash": "^4.18.1", "victory-core": "38.2.1" }, "peerDependencies": { "react": ">=18" } }, "sha512-hz4Zrv14tiaHtQY2VY19XET8RXrNB4VPH73jTjcpWtkEKAfJX8ayCLoomsbi+ObAj3MzcFBCcenWo4ch0FYWGQ=="],
 
-    "victory-voronoi-container": ["victory-voronoi-container@38.2.0", "", { "dependencies": { "delaunay-find": "0.0.6", "lodash": "^4.18.1", "react-fast-compare": "^3.2.0", "victory-core": "38.2.0", "victory-tooltip": "38.2.0" }, "peerDependencies": { "react": ">=18" } }, "sha512-9t1HB+mNycffz2mb2Q/ptjmVlcyGlLzO6MMzuDiXIxsomY8SNeZWkpIxT07EdBMUMbUlusgQOWoukphGJvxpPw=="],
+    "victory-voronoi-container": ["victory-voronoi-container@38.2.1", "", { "dependencies": { "delaunay-find": "0.0.6", "lodash": "^4.18.1", "react-fast-compare": "^3.2.0", "victory-core": "38.2.1", "victory-tooltip": "38.2.1" }, "peerDependencies": { "react": ">=18" } }, "sha512-k7CO3xfNS83SanI7sJcfHDXYA6oxfHkKvBa62PjJkRmLssFSAeERg+8VgVyQrcbxk62M1zIKPCCSbjSrsAm6Cg=="],
 
-    "victory-zoom-container": ["victory-zoom-container@38.2.0", "", { "dependencies": { "lodash": "^4.18.1", "victory-core": "38.2.0" }, "peerDependencies": { "react": ">=18" } }, "sha512-lNpiJpXbGkcL+OprRtsV35Ulci/x0EGD/ZY7GIZK8ciFsueKANpBtdOuKzexyJUS+qlTTd83NduQi4QKcurt9w=="],
+    "victory-zoom-container": ["victory-zoom-container@38.2.1", "", { "dependencies": { "lodash": "^4.18.1", "victory-core": "38.2.1" }, "peerDependencies": { "react": ">=18" } }, "sha512-jAYaZt6dnl/qvZXhPRMrrt/wgkU5I1MgF5Uauh4k8GqOGIILvA65GxjyTpNEVcToBh+IMDDK3ML8LI7BPh3acg=="],
 
     "vite-compatible-readable-stream": ["vite-compatible-readable-stream@3.6.1", "", { "dependencies": { "inherits": "^2.0.3", "string_decoder": "^1.1.1", "util-deprecate": "^1.0.1" } }, "sha512-t20zYkrSf868+j/p31cRIGN28Phrjm3nRSLR2fyc2tiWi4cZGVdv68yNlwnIINTkMTmPoMiSlc0OadaO7DXZaQ=="],
 
@@ -1207,17 +1207,17 @@
 
     "victory-area/lodash": ["lodash@4.18.1", "", {}, "sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q=="],
 
-    "victory-area/victory-vendor": ["victory-vendor@38.2.0", "", { "dependencies": { "@types/d3-array": "^3.0.3", "@types/d3-ease": "^3.0.0", "@types/d3-interpolate": "^3.0.1", "@types/d3-scale": "^4.0.2", "@types/d3-shape": "^3.1.0", "@types/d3-time": "^3.0.0", "@types/d3-timer": "^3.0.0", "d3-array": "^3.1.6", "d3-ease": "^3.0.1", "d3-interpolate": "^3.0.1", "d3-scale": "^4.0.2", "d3-shape": "^3.1.0", "d3-time": "^3.0.0", "d3-timer": "^3.0.1" } }, "sha512-mgaQhuPudLlQ7EhCNbv2zjcr2NrLlaSB6dbcIk834E0wWuBcic4ROYZ+onNQS0o8MvHGm+RgiD8lyR2RgjH3og=="],
+    "victory-area/victory-vendor": ["victory-vendor@38.2.1", "", { "dependencies": { "@types/d3-array": "^3.0.3", "@types/d3-ease": "^3.0.0", "@types/d3-interpolate": "^3.0.1", "@types/d3-scale": "^4.0.2", "@types/d3-shape": "^3.1.0", "@types/d3-time": "^3.0.0", "@types/d3-timer": "^3.0.0", "d3-array": "^3.1.6", "d3-ease": "^3.0.1", "d3-interpolate": "^3.0.1", "d3-scale": "^4.0.2", "d3-shape": "^3.1.0", "d3-time": "^3.0.0", "d3-timer": "^3.0.1" } }, "sha512-AMD64YCnyRqgt5h8eGSgUgUcixKyS2mwb2cTbcrUvyuyn3I+tBloZIOtTN+yc2T4jLfy+GwydNGcRkGMOTeBpQ=="],
 
     "victory-axis/lodash": ["lodash@4.18.1", "", {}, "sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q=="],
 
     "victory-bar/lodash": ["lodash@4.18.1", "", {}, "sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q=="],
 
-    "victory-bar/victory-vendor": ["victory-vendor@38.2.0", "", { "dependencies": { "@types/d3-array": "^3.0.3", "@types/d3-ease": "^3.0.0", "@types/d3-interpolate": "^3.0.1", "@types/d3-scale": "^4.0.2", "@types/d3-shape": "^3.1.0", "@types/d3-time": "^3.0.0", "@types/d3-timer": "^3.0.0", "d3-array": "^3.1.6", "d3-ease": "^3.0.1", "d3-interpolate": "^3.0.1", "d3-scale": "^4.0.2", "d3-shape": "^3.1.0", "d3-time": "^3.0.0", "d3-timer": "^3.0.1" } }, "sha512-mgaQhuPudLlQ7EhCNbv2zjcr2NrLlaSB6dbcIk834E0wWuBcic4ROYZ+onNQS0o8MvHGm+RgiD8lyR2RgjH3og=="],
+    "victory-bar/victory-vendor": ["victory-vendor@38.2.1", "", { "dependencies": { "@types/d3-array": "^3.0.3", "@types/d3-ease": "^3.0.0", "@types/d3-interpolate": "^3.0.1", "@types/d3-scale": "^4.0.2", "@types/d3-shape": "^3.1.0", "@types/d3-time": "^3.0.0", "@types/d3-timer": "^3.0.0", "d3-array": "^3.1.6", "d3-ease": "^3.0.1", "d3-interpolate": "^3.0.1", "d3-scale": "^4.0.2", "d3-shape": "^3.1.0", "d3-time": "^3.0.0", "d3-timer": "^3.0.1" } }, "sha512-AMD64YCnyRqgt5h8eGSgUgUcixKyS2mwb2cTbcrUvyuyn3I+tBloZIOtTN+yc2T4jLfy+GwydNGcRkGMOTeBpQ=="],
 
     "victory-box-plot/lodash": ["lodash@4.18.1", "", {}, "sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q=="],
 
-    "victory-box-plot/victory-vendor": ["victory-vendor@38.2.0", "", { "dependencies": { "@types/d3-array": "^3.0.3", "@types/d3-ease": "^3.0.0", "@types/d3-interpolate": "^3.0.1", "@types/d3-scale": "^4.0.2", "@types/d3-shape": "^3.1.0", "@types/d3-time": "^3.0.0", "@types/d3-timer": "^3.0.0", "d3-array": "^3.1.6", "d3-ease": "^3.0.1", "d3-interpolate": "^3.0.1", "d3-scale": "^4.0.2", "d3-shape": "^3.1.0", "d3-time": "^3.0.0", "d3-timer": "^3.0.1" } }, "sha512-mgaQhuPudLlQ7EhCNbv2zjcr2NrLlaSB6dbcIk834E0wWuBcic4ROYZ+onNQS0o8MvHGm+RgiD8lyR2RgjH3og=="],
+    "victory-box-plot/victory-vendor": ["victory-vendor@38.2.1", "", { "dependencies": { "@types/d3-array": "^3.0.3", "@types/d3-ease": "^3.0.0", "@types/d3-interpolate": "^3.0.1", "@types/d3-scale": "^4.0.2", "@types/d3-shape": "^3.1.0", "@types/d3-time": "^3.0.0", "@types/d3-timer": "^3.0.0", "d3-array": "^3.1.6", "d3-ease": "^3.0.1", "d3-interpolate": "^3.0.1", "d3-scale": "^4.0.2", "d3-shape": "^3.1.0", "d3-time": "^3.0.0", "d3-timer": "^3.0.1" } }, "sha512-AMD64YCnyRqgt5h8eGSgUgUcixKyS2mwb2cTbcrUvyuyn3I+tBloZIOtTN+yc2T4jLfy+GwydNGcRkGMOTeBpQ=="],
 
     "victory-brush-container/lodash": ["lodash@4.18.1", "", {}, "sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q=="],
 
@@ -1229,7 +1229,7 @@
 
     "victory-core/lodash": ["lodash@4.18.1", "", {}, "sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q=="],
 
-    "victory-core/victory-vendor": ["victory-vendor@38.2.0", "", { "dependencies": { "@types/d3-array": "^3.0.3", "@types/d3-ease": "^3.0.0", "@types/d3-interpolate": "^3.0.1", "@types/d3-scale": "^4.0.2", "@types/d3-shape": "^3.1.0", "@types/d3-time": "^3.0.0", "@types/d3-timer": "^3.0.0", "d3-array": "^3.1.6", "d3-ease": "^3.0.1", "d3-interpolate": "^3.0.1", "d3-scale": "^4.0.2", "d3-shape": "^3.1.0", "d3-time": "^3.0.0", "d3-timer": "^3.0.1" } }, "sha512-mgaQhuPudLlQ7EhCNbv2zjcr2NrLlaSB6dbcIk834E0wWuBcic4ROYZ+onNQS0o8MvHGm+RgiD8lyR2RgjH3og=="],
+    "victory-core/victory-vendor": ["victory-vendor@38.2.1", "", { "dependencies": { "@types/d3-array": "^3.0.3", "@types/d3-ease": "^3.0.0", "@types/d3-interpolate": "^3.0.1", "@types/d3-scale": "^4.0.2", "@types/d3-shape": "^3.1.0", "@types/d3-time": "^3.0.0", "@types/d3-timer": "^3.0.0", "d3-array": "^3.1.6", "d3-ease": "^3.0.1", "d3-interpolate": "^3.0.1", "d3-scale": "^4.0.2", "d3-shape": "^3.1.0", "d3-time": "^3.0.0", "d3-timer": "^3.0.1" } }, "sha512-AMD64YCnyRqgt5h8eGSgUgUcixKyS2mwb2cTbcrUvyuyn3I+tBloZIOtTN+yc2T4jLfy+GwydNGcRkGMOTeBpQ=="],
 
     "victory-create-container/lodash": ["lodash@4.18.1", "", {}, "sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q=="],
 
@@ -1239,17 +1239,17 @@
 
     "victory-group/lodash": ["lodash@4.18.1", "", {}, "sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q=="],
 
-    "victory-histogram/victory-vendor": ["victory-vendor@38.2.0", "", { "dependencies": { "@types/d3-array": "^3.0.3", "@types/d3-ease": "^3.0.0", "@types/d3-interpolate": "^3.0.1", "@types/d3-scale": "^4.0.2", "@types/d3-shape": "^3.1.0", "@types/d3-time": "^3.0.0", "@types/d3-timer": "^3.0.0", "d3-array": "^3.1.6", "d3-ease": "^3.0.1", "d3-interpolate": "^3.0.1", "d3-scale": "^4.0.2", "d3-shape": "^3.1.0", "d3-time": "^3.0.0", "d3-timer": "^3.0.1" } }, "sha512-mgaQhuPudLlQ7EhCNbv2zjcr2NrLlaSB6dbcIk834E0wWuBcic4ROYZ+onNQS0o8MvHGm+RgiD8lyR2RgjH3og=="],
+    "victory-histogram/victory-vendor": ["victory-vendor@38.2.1", "", { "dependencies": { "@types/d3-array": "^3.0.3", "@types/d3-ease": "^3.0.0", "@types/d3-interpolate": "^3.0.1", "@types/d3-scale": "^4.0.2", "@types/d3-shape": "^3.1.0", "@types/d3-time": "^3.0.0", "@types/d3-timer": "^3.0.0", "d3-array": "^3.1.6", "d3-ease": "^3.0.1", "d3-interpolate": "^3.0.1", "d3-scale": "^4.0.2", "d3-shape": "^3.1.0", "d3-time": "^3.0.0", "d3-timer": "^3.0.1" } }, "sha512-AMD64YCnyRqgt5h8eGSgUgUcixKyS2mwb2cTbcrUvyuyn3I+tBloZIOtTN+yc2T4jLfy+GwydNGcRkGMOTeBpQ=="],
 
     "victory-legend/lodash": ["lodash@4.18.1", "", {}, "sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q=="],
 
     "victory-line/lodash": ["lodash@4.18.1", "", {}, "sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q=="],
 
-    "victory-line/victory-vendor": ["victory-vendor@38.2.0", "", { "dependencies": { "@types/d3-array": "^3.0.3", "@types/d3-ease": "^3.0.0", "@types/d3-interpolate": "^3.0.1", "@types/d3-scale": "^4.0.2", "@types/d3-shape": "^3.1.0", "@types/d3-time": "^3.0.0", "@types/d3-timer": "^3.0.0", "d3-array": "^3.1.6", "d3-ease": "^3.0.1", "d3-interpolate": "^3.0.1", "d3-scale": "^4.0.2", "d3-shape": "^3.1.0", "d3-time": "^3.0.0", "d3-timer": "^3.0.1" } }, "sha512-mgaQhuPudLlQ7EhCNbv2zjcr2NrLlaSB6dbcIk834E0wWuBcic4ROYZ+onNQS0o8MvHGm+RgiD8lyR2RgjH3og=="],
+    "victory-line/victory-vendor": ["victory-vendor@38.2.1", "", { "dependencies": { "@types/d3-array": "^3.0.3", "@types/d3-ease": "^3.0.0", "@types/d3-interpolate": "^3.0.1", "@types/d3-scale": "^4.0.2", "@types/d3-shape": "^3.1.0", "@types/d3-time": "^3.0.0", "@types/d3-timer": "^3.0.0", "d3-array": "^3.1.6", "d3-ease": "^3.0.1", "d3-interpolate": "^3.0.1", "d3-scale": "^4.0.2", "d3-shape": "^3.1.0", "d3-time": "^3.0.0", "d3-timer": "^3.0.1" } }, "sha512-AMD64YCnyRqgt5h8eGSgUgUcixKyS2mwb2cTbcrUvyuyn3I+tBloZIOtTN+yc2T4jLfy+GwydNGcRkGMOTeBpQ=="],
 
     "victory-pie/lodash": ["lodash@4.18.1", "", {}, "sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q=="],
 
-    "victory-pie/victory-vendor": ["victory-vendor@38.2.0", "", { "dependencies": { "@types/d3-array": "^3.0.3", "@types/d3-ease": "^3.0.0", "@types/d3-interpolate": "^3.0.1", "@types/d3-scale": "^4.0.2", "@types/d3-shape": "^3.1.0", "@types/d3-time": "^3.0.0", "@types/d3-timer": "^3.0.0", "d3-array": "^3.1.6", "d3-ease": "^3.0.1", "d3-interpolate": "^3.0.1", "d3-scale": "^4.0.2", "d3-shape": "^3.1.0", "d3-time": "^3.0.0", "d3-timer": "^3.0.1" } }, "sha512-mgaQhuPudLlQ7EhCNbv2zjcr2NrLlaSB6dbcIk834E0wWuBcic4ROYZ+onNQS0o8MvHGm+RgiD8lyR2RgjH3og=="],
+    "victory-pie/victory-vendor": ["victory-vendor@38.2.1", "", { "dependencies": { "@types/d3-array": "^3.0.3", "@types/d3-ease": "^3.0.0", "@types/d3-interpolate": "^3.0.1", "@types/d3-scale": "^4.0.2", "@types/d3-shape": "^3.1.0", "@types/d3-time": "^3.0.0", "@types/d3-timer": "^3.0.0", "d3-array": "^3.1.6", "d3-ease": "^3.0.1", "d3-interpolate": "^3.0.1", "d3-scale": "^4.0.2", "d3-shape": "^3.1.0", "d3-time": "^3.0.0", "d3-timer": "^3.0.1" } }, "sha512-AMD64YCnyRqgt5h8eGSgUgUcixKyS2mwb2cTbcrUvyuyn3I+tBloZIOtTN+yc2T4jLfy+GwydNGcRkGMOTeBpQ=="],
 
     "victory-polar-axis/lodash": ["lodash@4.18.1", "", {}, "sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q=="],
 
